@@ -2703,7 +2703,7 @@
       ],
       "freeQuotaDesc": "常见问题中明确写到“新用户注册就送免费额度”。页面还提供控制台、文档和 API 地址，说明可直接注册后使用。",
       "firstSeenAt": "2026-04-08T05:44:58.159Z",
-      "lastUpdatedAt": "2026-11-28T12:39:21.834Z"
+      "lastUpdatedAt": "2026-11-29T12:54:09.316Z"
     },
     {
       "url": "https://api.apiyi.com/",
@@ -2978,7 +2978,7 @@
       ],
       "freeQuotaDesc": "页面明确写明“欢迎使用我们提供的完全免费的公益AI接口服务”，强调该服务为公益性质且完全免费。",
       "firstSeenAt": "2026-04-08T05:44:58.159Z",
-      "lastUpdatedAt": "2026-11-28T12:39:21.834Z"
+      "lastUpdatedAt": "2026-11-29T12:54:09.316Z"
     },
     {
       "url": "https://gptocean.com/d/1824",
@@ -3335,7 +3335,7 @@
       ],
       "freeQuotaDesc": "页面写明“本站提供一个免费的AI/LLM API公益服务”，登录即送 200 次额度，剩余次数小于等于 50 次时可申请再加 200 次；并明确说明“本服务完全免费”。",
       "firstSeenAt": "2026-04-17T06:00:52.766Z",
-      "lastUpdatedAt": "2026-11-28T12:39:21.834Z"
+      "lastUpdatedAt": "2026-11-29T12:54:09.316Z"
     },
     {
       "url": "https://api.quickcloud.one/",
@@ -3469,7 +3469,7 @@
         "公益 api"
       ],
       "firstSeenAt": "2026-04-20T06:11:59.015Z",
-      "lastUpdatedAt": "2026-11-28T12:39:21.834Z"
+      "lastUpdatedAt": "2026-11-29T12:54:09.316Z"
     },
     {
       "url": "https://developer.aliyun.com/article/1651969",
@@ -3824,5 +3824,5 @@
       "lastUpdatedAt": "2026-05-07T06:31:53.378Z"
     }
   ],
-  "lastCollectedAt": "2026-11-28T12:40:00.931Z"
+  "lastCollectedAt": "2026-11-29T12:54:47.775Z"
 }
