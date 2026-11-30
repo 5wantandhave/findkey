@@ -572,7 +572,7 @@
       ],
       "freeQuotaDesc": "",
       "firstSeenAt": "2026-03-27T09:31:52.793Z",
-      "lastUpdatedAt": "2026-11-28T12:39:21.834Z"
+      "lastUpdatedAt": "2026-11-30T14:50:40.977Z"
     },
     {
       "url": "https://www.xzzti.cn/",
@@ -1066,7 +1066,7 @@
       ],
       "freeQuotaDesc": "页面明确提到新用户注册送 10 刀，属于注册即送的免费额度/试用福利。",
       "firstSeenAt": "2026-03-27T09:31:52.793Z",
-      "lastUpdatedAt": "2026-11-26T13:29:12.170Z"
+      "lastUpdatedAt": "2026-11-30T14:50:40.977Z"
     },
     {
       "url": "https://chat-api4.tx648.asia/",
@@ -2929,7 +2929,7 @@
       ],
       "freeQuotaDesc": "标题明确标注为“公益站”，说明带有公益/免费服务属性，但当前内容片段未看到具体免费额度、试用次数或赠送规则。",
       "firstSeenAt": "2026-04-08T05:44:58.159Z",
-      "lastUpdatedAt": "2026-11-28T12:39:21.834Z"
+      "lastUpdatedAt": "2026-11-30T14:50:40.977Z"
     },
     {
       "url": "https://linux.do/top?per_page=50&period=weekly",
@@ -3335,7 +3335,7 @@
       ],
       "freeQuotaDesc": "页面写明“本站提供一个免费的AI/LLM API公益服务”，登录即送 200 次额度，剩余次数小于等于 50 次时可申请再加 200 次；并明确说明“本服务完全免费”。",
       "firstSeenAt": "2026-04-17T06:00:52.766Z",
-      "lastUpdatedAt": "2026-11-29T12:54:09.316Z"
+      "lastUpdatedAt": "2026-11-30T14:50:40.977Z"
     },
     {
       "url": "https://api.quickcloud.one/",
@@ -3824,5 +3824,5 @@
       "lastUpdatedAt": "2026-05-07T06:31:53.378Z"
     }
   ],
-  "lastCollectedAt": "2026-11-29T12:54:47.775Z"
+  "lastCollectedAt": "2026-11-30T14:51:25.465Z"
 }
