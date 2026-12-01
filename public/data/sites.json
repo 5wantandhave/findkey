@@ -645,7 +645,7 @@
       ],
       "freeQuotaDesc": "页面写明“免费接口仅支持 GPT-3.5 模型”，key 可通过控制台新建子 key 获取且“无需充值”；同时限制为单用户每分钟 30 次请求。",
       "firstSeenAt": "2026-03-27T09:31:52.793Z",
-      "lastUpdatedAt": "2026-11-27T13:26:10.594Z"
+      "lastUpdatedAt": "2026-12-01T22:09:38.049Z"
     },
     {
       "url": "https://api.zetatechs.com/",
@@ -747,7 +747,7 @@
       ],
       "freeQuotaDesc": "页面明确提到这是“免费、OpenAI 兼容的公益API站”，并说明“无需注册即可用”，体现出明显的免费/公益可用性。",
       "firstSeenAt": "2026-03-27T09:31:52.793Z",
-      "lastUpdatedAt": "2026-11-27T13:26:10.594Z"
+      "lastUpdatedAt": "2026-12-01T22:09:38.049Z"
     },
     {
       "url": "https://github.com/popjane/free_chatgpt_api",
@@ -1066,7 +1066,7 @@
       ],
       "freeQuotaDesc": "页面明确提到新用户注册送 10 刀，属于注册即送的免费额度/试用福利。",
       "firstSeenAt": "2026-03-27T09:31:52.793Z",
-      "lastUpdatedAt": "2026-11-30T14:50:40.977Z"
+      "lastUpdatedAt": "2026-12-01T22:09:38.049Z"
     },
     {
       "url": "https://chat-api4.tx648.asia/",
@@ -2902,7 +2902,7 @@
       ],
       "freeQuotaDesc": "",
       "firstSeenAt": "2026-04-08T05:44:58.159Z",
-      "lastUpdatedAt": "2026-11-19T12:25:41.138Z"
+      "lastUpdatedAt": "2026-12-01T22:09:38.049Z"
     },
     {
       "url": "https://runanytime.hxi.me/",
@@ -3335,7 +3335,7 @@
       ],
       "freeQuotaDesc": "页面写明“本站提供一个免费的AI/LLM API公益服务”，登录即送 200 次额度，剩余次数小于等于 50 次时可申请再加 200 次；并明确说明“本服务完全免费”。",
       "firstSeenAt": "2026-04-17T06:00:52.766Z",
-      "lastUpdatedAt": "2026-11-30T14:50:40.977Z"
+      "lastUpdatedAt": "2026-12-01T22:09:38.049Z"
     },
     {
       "url": "https://api.quickcloud.one/",
@@ -3535,7 +3535,7 @@
         "Claude Code 公益站"
       ],
       "firstSeenAt": "2026-04-21T06:00:01.484Z",
-      "lastUpdatedAt": "2026-11-28T12:39:21.834Z"
+      "lastUpdatedAt": "2026-12-01T22:09:38.049Z"
     },
     {
       "url": "https://voapi.org",
@@ -3824,5 +3824,5 @@
       "lastUpdatedAt": "2026-05-07T06:31:53.378Z"
     }
   ],
-  "lastCollectedAt": "2026-11-30T14:51:25.465Z"
+  "lastCollectedAt": "2026-12-01T22:10:34.323Z"
 }
