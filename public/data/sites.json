@@ -572,7 +572,7 @@
       ],
       "freeQuotaDesc": "",
       "firstSeenAt": "2026-03-27T09:31:52.793Z",
-      "lastUpdatedAt": "2026-12-05T12:52:22.114Z"
+      "lastUpdatedAt": "2026-12-06T12:50:20.035Z"
     },
     {
       "url": "https://www.xzzti.cn/",
@@ -620,7 +620,7 @@
       ],
       "freeQuotaDesc": "页面写明“提供完全免费的AI API服务”，并列出公益站模型限额，例如 GPT-4o 系列为 30 次/日。",
       "firstSeenAt": "2026-03-27T09:31:52.793Z",
-      "lastUpdatedAt": "2026-11-26T13:29:12.170Z"
+      "lastUpdatedAt": "2026-12-06T12:50:20.035Z"
     },
     {
       "url": "https://www.openai-hk.com/docs/lab/free-api.html",
@@ -747,7 +747,7 @@
       ],
       "freeQuotaDesc": "页面明确提到这是“免费、OpenAI 兼容的公益API站”，并说明“无需注册即可用”，体现出明显的免费/公益可用性。",
       "firstSeenAt": "2026-03-27T09:31:52.793Z",
-      "lastUpdatedAt": "2026-12-04T04:56:21.484Z"
+      "lastUpdatedAt": "2026-12-06T12:50:20.035Z"
     },
     {
       "url": "https://github.com/popjane/free_chatgpt_api",
@@ -3335,7 +3335,7 @@
       ],
       "freeQuotaDesc": "页面写明“本站提供一个免费的AI/LLM API公益服务”，登录即送 200 次额度，剩余次数小于等于 50 次时可申请再加 200 次；并明确说明“本服务完全免费”。",
       "firstSeenAt": "2026-04-17T06:00:52.766Z",
-      "lastUpdatedAt": "2026-12-05T12:52:22.114Z"
+      "lastUpdatedAt": "2026-12-06T12:50:20.035Z"
     },
     {
       "url": "https://api.quickcloud.one/",
@@ -3469,7 +3469,7 @@
         "公益 api"
       ],
       "firstSeenAt": "2026-04-20T06:11:59.015Z",
-      "lastUpdatedAt": "2026-12-05T12:52:22.114Z"
+      "lastUpdatedAt": "2026-12-06T12:50:20.035Z"
     },
     {
       "url": "https://developer.aliyun.com/article/1651969",
@@ -3824,5 +3824,5 @@
       "lastUpdatedAt": "2026-05-07T06:31:53.378Z"
     }
   ],
-  "lastCollectedAt": "2026-12-05T12:53:02.158Z"
+  "lastCollectedAt": "2026-12-06T12:50:52.265Z"
 }
