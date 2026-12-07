@@ -572,7 +572,7 @@
       ],
       "freeQuotaDesc": "",
       "firstSeenAt": "2026-03-27T09:31:52.793Z",
-      "lastUpdatedAt": "2026-12-06T12:50:20.035Z"
+      "lastUpdatedAt": "2026-12-07T14:35:50.528Z"
     },
     {
       "url": "https://www.xzzti.cn/",
@@ -747,7 +747,7 @@
       ],
       "freeQuotaDesc": "页面明确提到这是“免费、OpenAI 兼容的公益API站”，并说明“无需注册即可用”，体现出明显的免费/公益可用性。",
       "firstSeenAt": "2026-03-27T09:31:52.793Z",
-      "lastUpdatedAt": "2026-12-06T12:50:20.035Z"
+      "lastUpdatedAt": "2026-12-07T14:35:50.528Z"
     },
     {
       "url": "https://github.com/popjane/free_chatgpt_api",
@@ -1066,7 +1066,7 @@
       ],
       "freeQuotaDesc": "页面明确提到新用户注册送 10 刀，属于注册即送的免费额度/试用福利。",
       "firstSeenAt": "2026-03-27T09:31:52.793Z",
-      "lastUpdatedAt": "2026-12-05T12:52:22.114Z"
+      "lastUpdatedAt": "2026-12-07T14:35:50.528Z"
     },
     {
       "url": "https://chat-api4.tx648.asia/",
@@ -3335,7 +3335,7 @@
       ],
       "freeQuotaDesc": "页面写明“本站提供一个免费的AI/LLM API公益服务”，登录即送 200 次额度，剩余次数小于等于 50 次时可申请再加 200 次；并明确说明“本服务完全免费”。",
       "firstSeenAt": "2026-04-17T06:00:52.766Z",
-      "lastUpdatedAt": "2026-12-06T12:50:20.035Z"
+      "lastUpdatedAt": "2026-12-07T14:35:50.528Z"
     },
     {
       "url": "https://api.quickcloud.one/",
@@ -3469,7 +3469,7 @@
         "公益 api"
       ],
       "firstSeenAt": "2026-04-20T06:11:59.015Z",
-      "lastUpdatedAt": "2026-12-06T12:50:20.035Z"
+      "lastUpdatedAt": "2026-12-07T14:35:50.528Z"
     },
     {
       "url": "https://developer.aliyun.com/article/1651969",
@@ -3535,7 +3535,7 @@
         "Claude Code 公益站"
       ],
       "firstSeenAt": "2026-04-21T06:00:01.484Z",
-      "lastUpdatedAt": "2026-12-04T04:56:21.484Z"
+      "lastUpdatedAt": "2026-12-07T14:35:50.528Z"
     },
     {
       "url": "https://voapi.org",
@@ -3824,5 +3824,5 @@
       "lastUpdatedAt": "2026-05-07T06:31:53.378Z"
     }
   ],
-  "lastCollectedAt": "2026-12-06T12:50:52.265Z"
+  "lastCollectedAt": "2026-12-07T14:36:25.495Z"
 }
