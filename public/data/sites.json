@@ -3335,7 +3335,7 @@
       ],
       "freeQuotaDesc": "页面写明“本站提供一个免费的AI/LLM API公益服务”，登录即送 200 次额度，剩余次数小于等于 50 次时可申请再加 200 次；并明确说明“本服务完全免费”。",
       "firstSeenAt": "2026-04-17T06:00:52.766Z",
-      "lastUpdatedAt": "2026-12-10T19:10:00.949Z"
+      "lastUpdatedAt": "2026-12-11T20:23:48.578Z"
     },
     {
       "url": "https://api.quickcloud.one/",
@@ -3824,5 +3824,5 @@
       "lastUpdatedAt": "2026-05-07T06:31:53.378Z"
     }
   ],
-  "lastCollectedAt": "2026-12-10T19:10:41.540Z"
+  "lastCollectedAt": "2026-12-11T20:24:29.859Z"
 }
