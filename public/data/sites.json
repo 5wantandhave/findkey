@@ -1066,7 +1066,7 @@
       ],
       "freeQuotaDesc": "页面明确提到新用户注册送 10 刀，属于注册即送的免费额度/试用福利。",
       "firstSeenAt": "2026-03-27T09:31:52.793Z",
-      "lastUpdatedAt": "2026-12-15T23:58:59.393Z"
+      "lastUpdatedAt": "2026-12-24T11:08:13.204Z"
     },
     {
       "url": "https://chat-api4.tx648.asia/",
@@ -3824,5 +3824,5 @@
       "lastUpdatedAt": "2026-05-07T06:31:53.378Z"
     }
   ],
-  "lastCollectedAt": "2026-12-23T11:07:11.672Z"
+  "lastCollectedAt": "2026-12-24T11:08:37.538Z"
 }
